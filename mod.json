@@ -1,0 +1,15 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "le0no.test-mod",
+    "name": "Test Mod",
+    "version": "v1.0.0",
+    "developer": "le0no",
+    "description": "my first test mod",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    }
+}
